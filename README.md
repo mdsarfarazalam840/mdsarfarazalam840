@@ -152,7 +152,7 @@ Here are some ideas to get you started:
 
 **🐱 My GitHub Data** 
 
-> 📦 195.2 kB Used in GitHub's Storage 
+> 📦 195.6 kB Used in GitHub's Storage 
  > 
 > 🏆 562 Contributions in the Year 2026
  > 
@@ -189,47 +189,46 @@ Sunday                   394 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-TypeScript               1 hr 9 mins         ████████████░░░░░░░░░░░░░   48.43 % 
-Markdown                 34 mins             ██████░░░░░░░░░░░░░░░░░░░   23.68 % 
-Other                    14 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.80 % 
-JavaScript               9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.37 % 
-TOML                     6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.26 % 
+TypeScript               53 mins             ████████████████████░░░░░   78.10 % 
+JSON                     9 mins              ███░░░░░░░░░░░░░░░░░░░░░░   13.34 % 
+YAML                     4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.36 % 
+Text                     1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.03 % 
+Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.12 % 
 
 🔥 Editors: 
-VS Code                  1 hr 23 mins        ███████████████░░░░░░░░░░   58.24 % 
-Claude Code              43 mins             ███████░░░░░░░░░░░░░░░░░░   29.87 % 
-Opencode Cli             11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.75 % 
-OpenCode                 5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.14 % 
+Opencode Cli             1 hr 2 mins         ███████████████████████░░   91.16 % 
+VS Code                  6 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.84 % 
 
 🐱‍💻 Projects: 
-Quran-website            2 hrs 22 mins       █████████████████████████   98.74 % 
-freemoviesuggestion      1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.26 % 
+what-if                  1 hr                ██████████████████████░░░   88.10 % 
+Quran-website            4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.17 % 
+DABActionEnergyPrices    2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.06 % 
+freemoviesuggestion      1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.66 % 
 
 💻 Operating System: 
-Windows                  2 hrs 24 mins       █████████████████████████   100.00 % 
+Windows                  1 hr 8 mins         █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 44 mins (72.7%)
+⏱ AI Coding Time: 1 hr 6 mins (97.34%)
 
-✍️ 1,646 lines written by AI, 18 lines written by hand (98.92% AI-written)
+✍️ 1,235 lines written by AI, 16 lines written by hand (98.72% AI-written)
 
-🔤 495,549 Input Tokens, 51,545 Output Tokens
+🔤 1,059,647 Input Tokens, 109,279 Output Tokens
 
-💵 $21.46 Estimated AI Cost This Week
+💵 $71.28 Estimated AI Cost This Week
 
-🧠 10 AI Sessions, 30 AI Prompts
+🧠 2 AI Sessions, 16 AI Prompts
 
-DeepSeek                 1,653 lines         █████████████████████████   100.00 % 
-Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+DeepSeek                 1,237 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.92% of written lines came from AI
-📄 Detailed Prompter — average 625 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 1.14% of changed lines were hand-edited
+🤖 AI-Driven — 98.72% of written lines came from AI
+📄 Detailed Prompter — average 506 characters per prompt
+🔁 Iterative Prompter — average 8 prompts per session
+🚀 High AI Trust — 1.36% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
@@ -245,7 +244,7 @@ MDX                      1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 30/11/2026 07:46:09 UTC
+ Last Updated on 01/12/2026 15:39:49 UTC
 <!--END_SECTION:waka-->
 
 
