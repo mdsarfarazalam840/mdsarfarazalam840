@@ -152,7 +152,7 @@ Here are some ideas to get you started:
 
 **🐱 My GitHub Data** 
 
-> 📦 195.8 kB Used in GitHub's Storage 
+> 📦 195.6 kB Used in GitHub's Storage 
  > 
 > 🏆 562 Contributions in the Year 2026
  > 
@@ -189,46 +189,22 @@ Sunday                   394 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-TypeScript               53 mins             ████████████████████░░░░░   78.10 % 
-JSON                     9 mins              ███░░░░░░░░░░░░░░░░░░░░░░   13.34 % 
-YAML                     4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.36 % 
-Text                     1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.03 % 
-Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.12 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-Opencode Cli             1 hr 2 mins         ███████████████████████░░   91.16 % 
-VS Code                  6 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.84 % 
+No Activity Tracked This Week
 
 🐱‍💻 Projects: 
-what-if                  1 hr                ██████████████████████░░░   88.10 % 
-Quran-website            4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.17 % 
-DABActionEnergyPrices    2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.06 % 
-freemoviesuggestion      1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.66 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Windows                  1 hr 8 mins         █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 6 mins (97.34%)
-
-✍️ 1,235 lines written by AI, 16 lines written by hand (98.72% AI-written)
-
-🔤 1,059,647 Input Tokens, 109,279 Output Tokens
-
-💵 $71.28 Estimated AI Cost This Week
-
-🧠 2 AI Sessions, 16 AI Prompts
-
-DeepSeek                 1,237 lines         █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 98.72% of written lines came from AI
-📄 Detailed Prompter — average 506 characters per prompt
-🔁 Iterative Prompter — average 8 prompts per session
-🚀 High AI Trust — 1.36% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in JavaScript** 
@@ -244,7 +220,7 @@ MDX                      1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 02/12/2026 21:14:58 UTC
+ Last Updated on 04/12/2026 00:49:38 UTC
 <!--END_SECTION:waka-->
 
 
