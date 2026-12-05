@@ -152,7 +152,7 @@ Here are some ideas to get you started:
 
 **🐱 My GitHub Data** 
 
-> 📦 195.6 kB Used in GitHub's Storage 
+> 📦 196.3 kB Used in GitHub's Storage 
  > 
 > 🏆 562 Contributions in the Year 2026
  > 
@@ -189,22 +189,41 @@ Sunday                   394 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+TypeScript               50 mins             █████████████████████░░░░   84.75 % 
+JSON                     9 mins              ████░░░░░░░░░░░░░░░░░░░░░   15.25 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+Opencode Cli             46 mins             ████████████████████░░░░░   78.36 % 
+VS Code                  12 mins             █████░░░░░░░░░░░░░░░░░░░░   21.64 % 
 
 🐱‍💻 Projects: 
-No Activity Tracked This Week
+what-if                  50 mins             █████████████████████░░░░   85.64 % 
+DABActionEnergyPrices    8 mins              ████░░░░░░░░░░░░░░░░░░░░░   14.36 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Windows                  59 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 59 mins (100.0%)
+
+✍️ 1,285 lines written by AI, 0 lines written by hand (100.0% AI-written)
+
+🔤 358,999 Input Tokens, 86,855 Output Tokens
+
+💵 $49.40 Estimated AI Cost This Week
+
+🧠 1 AI Sessions, 2 AI Prompts
+
+DeepSeek                 1,291 lines         █████████████████████████   100.00 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 100.0% of written lines came from AI
+📝 Concise Prompter — average 82 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
@@ -220,7 +239,7 @@ MDX                      1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 04/12/2026 00:49:38 UTC
+ Last Updated on 05/12/2026 07:16:53 UTC
 <!--END_SECTION:waka-->
 
 
