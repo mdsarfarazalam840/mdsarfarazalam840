@@ -148,38 +148,38 @@ Here are some ideas to get you started:
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-241%20hrs%2053%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-4.79%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-4.87%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 196.7 kB Used in GitHub's Storage 
+> 📦 197.4 kB Used in GitHub's Storage 
  > 
-> 🏆 566 Contributions in the Year 2026
+> 🏆 572 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
-> 📜 150 Public Repositories 
+> 📜 151 Public Repositories 
  > 
 > 🔑 1 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                443 commits         ██████░░░░░░░░░░░░░░░░░░░   24.83 % 
-🌆 Daytime                492 commits         ███████░░░░░░░░░░░░░░░░░░   27.58 % 
-🌃 Evening                749 commits         ██████████░░░░░░░░░░░░░░░   41.98 % 
-🌙 Night                  100 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.61 % 
+🌞 Morning                448 commits         ██████░░░░░░░░░░░░░░░░░░░   24.92 % 
+🌆 Daytime                496 commits         ███████░░░░░░░░░░░░░░░░░░   27.59 % 
+🌃 Evening                754 commits         ██████████░░░░░░░░░░░░░░░   41.94 % 
+🌙 Night                  100 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.56 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   180 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.09 % 
-Tuesday                  268 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.02 % 
-Wednesday                387 commits         █████░░░░░░░░░░░░░░░░░░░░   21.69 % 
-Thursday                 72 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.04 % 
-Friday                   197 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.04 % 
-Saturday                 284 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.92 % 
-Sunday                   396 commits         ██████░░░░░░░░░░░░░░░░░░░   22.20 % 
+Monday                   180 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.01 % 
+Tuesday                  268 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.91 % 
+Wednesday                396 commits         ██████░░░░░░░░░░░░░░░░░░░   22.02 % 
+Thursday                 72 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.00 % 
+Friday                   197 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.96 % 
+Saturday                 284 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.80 % 
+Sunday                   401 commits         ██████░░░░░░░░░░░░░░░░░░░   22.30 % 
 ```
 
 
@@ -189,57 +189,62 @@ Sunday                   396 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-TypeScript               50 mins             █████████████████████░░░░   84.75 % 
-JSON                     9 mins              ████░░░░░░░░░░░░░░░░░░░░░   15.25 % 
+TypeScript               50 mins             ██████████░░░░░░░░░░░░░░░   40.28 % 
+Markdown                 33 mins             ███████░░░░░░░░░░░░░░░░░░   27.33 % 
+HTML                     14 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.33 % 
+JSON                     9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.24 % 
+YAML                     7 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.39 % 
 
 🔥 Editors: 
-Opencode Cli             46 mins             ████████████████████░░░░░   78.36 % 
-VS Code                  12 mins             █████░░░░░░░░░░░░░░░░░░░░   21.64 % 
+Opencode Cli             1 hr 43 mins        █████████████████████░░░░   83.16 % 
+VS Code                  20 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.84 % 
+OpenCode                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 🐱‍💻 Projects: 
-what-if                  50 mins             █████████████████████░░░░   85.64 % 
-DABActionEnergyPrices    8 mins              ████░░░░░░░░░░░░░░░░░░░░░   14.36 % 
+what-if                  50 mins             ██████████░░░░░░░░░░░░░░░   40.70 % 
+DABActionEnergyPrices    45 mins             █████████░░░░░░░░░░░░░░░░   36.86 % 
+energy_realtime          27 mins             ██████░░░░░░░░░░░░░░░░░░░   22.45 % 
 
 💻 Operating System: 
-Windows                  59 mins             █████████████████████████   100.00 % 
+Windows                  2 hrs 4 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 59 mins (100.0%)
+⏱ AI Coding Time: 2 hrs 4 mins (100.0%)
 
-✍️ 1,285 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 1,568 lines written by AI, 294 lines written by hand (84.21% AI-written)
 
-🔤 358,999 Input Tokens, 86,855 Output Tokens
+🔤 1,120,173 Input Tokens, 166,267 Output Tokens
 
-💵 $49.40 Estimated AI Cost This Week
+💵 $101.50 Estimated AI Cost This Week
 
-🧠 1 AI Sessions, 2 AI Prompts
+🧠 2 AI Sessions, 7 AI Prompts
 
-DeepSeek                 1,291 lines         █████████████████████████   100.00 % 
+DeepSeek                 1,613 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 82 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+🤖 AI-Driven — 84.21% of written lines came from AI
+📄 Detailed Prompter — average 850 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🚀 High AI Trust — 15.42% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
 
 ```text
-JavaScript               15 repos            ████████░░░░░░░░░░░░░░░░░   31.91 % 
-Python                   12 repos            ██████░░░░░░░░░░░░░░░░░░░   25.53 % 
-TypeScript               8 repos             ████░░░░░░░░░░░░░░░░░░░░░   17.02 % 
-HTML                     4 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.51 % 
-MDX                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.13 % 
+JavaScript               15 repos            ████████░░░░░░░░░░░░░░░░░   31.25 % 
+Python                   13 repos            ███████░░░░░░░░░░░░░░░░░░   27.08 % 
+TypeScript               8 repos             ████░░░░░░░░░░░░░░░░░░░░░   16.67 % 
+HTML                     4 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.33 % 
+MDX                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.08 % 
 ```
 
 
 
 
- Last Updated on 06/12/2026 07:03:52 UTC
+ Last Updated on 07/12/2026 07:40:59 UTC
 <!--END_SECTION:waka-->
 
 
