@@ -1,16 +1,96 @@
-
-<h1 align="center">👋</h1>
+<h1 align="center">Md Sarfaraz Alam</h1>
 
 <p align="center">
-  <img src="https://github.com/jrohitofficial/jrohitofficial/blob/master/code.gif?raw=true" height="50" alt="Code Animation" />
+  <strong>Full-Stack DevOps Engineer</strong> · Azure · Kubernetes · AI Ops
 </p>
 
-<h1 align="center">⏳ Year Progress</h1>
+<p align="center">
+  I'm a full-stack DevOps engineer, currently learning AI and applying it day to day: automating the boring parts and shipping it on the code side too. Eager to learn, and a very fast learner.
+</p>
 
 <p align="center">
-  <a href="https://github.com/jrohitofficial">
-    <img src="https://github.com/jrohitofficial/jrohitofficial/blob/master/277383089-1632db93-5d88-408c-aa7a-3be102febcd3.gif" alt="Animated footer bars" width="100%"/>
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&center=true&vCenter=true&width=640&color=%2336BCF7&lines=Full-Stack+DevOps+Engineer;Azure+%7C+Kubernetes+%7C+Dynatrace;AI+Ops+in+progress;Open+to+new+opportunities" alt="Typing animation: Full-Stack DevOps Engineer, Azure, Kubernetes, AI Ops" />
+</p>
+
+<!-- Neofetch-style card. Numbers are refreshed daily in-repo by
+     .github/workflows/neofetch-card.yml. To change what the card says, edit the
+     LINES list in tools/build_neofetch_svg.py and re-run it.
+     Raw URLs (not relative paths) are required for the dark/light swap to work. -->
+<a href="https://github.com/mdsarfarazalam840/mdsarfarazalam840">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdsarfarazalam840/mdsarfarazalam840/main/dark_mode.svg">
+    <img alt="Md Sarfaraz Alam's GitHub profile card" src="https://raw.githubusercontent.com/mdsarfarazalam840/mdsarfarazalam840/main/light_mode.svg" width="100%">
+  </picture>
+</a>
+
+---
+
+## 🧭 Now
+
+- 🔭 Building some private projects
+- 🤖 Learning AI Ops: a new thing every day
+- 💼 Open to hire: [md.sarfarazalam840@gmail.com](mailto:md.sarfarazalam840@gmail.com)
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What it is |
+| --- | --- |
+| [**3D-portfolio**](https://github.com/mdsarfarazalam840/3D-portfolio) | Elite 3D Azure portfolio built with React and Three.js |
+| [**freemoviesuggestion**](https://github.com/mdsarfarazalam840/freemoviesuggestion) | Free-tier-optimized movie suggestion platform: Astro + React + Supabase + Cloudflare Workers |
+| [**Islamic-website**](https://github.com/mdsarfarazalam840/Islamic-website) | Open-source Quran with 3 translations, Hadith collections, and a scholar video library |
+| [**Energy-realtime**](https://github.com/mdsarfarazalam840/Energy-realtime) | VoltScope: live energy-price intelligence streaming through Kafka and Databricks |
+| [**SelfHeal**](https://github.com/mdsarfarazalam840/SelfHeal) | Event-driven AIOps platform: Kafka backbone, LangGraph triage agent, OPA policy gate, Tinybird analytics |
+
+---
+
+## 🛠 Tech Stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+**Cloud & DevOps**
+
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes_(AKS)-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
+
+**Frameworks & Tools**
+
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black) ![Dynatrace](https://img.shields.io/badge/Dynatrace-1496FF?style=for-the-badge&logo=dynatrace&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Azure Data Factory](https://img.shields.io/badge/Azure_Data_Factory-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+
+**Databases**
+
+![MSSQL](https://img.shields.io/badge/MSSQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Cosmos DB](https://img.shields.io/badge/Cosmos_DB-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+
+---
+
+## 📊 Stats
+
+<!-- Self-hosted instance, because the public github-readme-stats.vercel.app is
+     permanently 503 DEPLOYMENT_PAUSED. This instance needs a PAT_1 env var
+     (GitHub PAT, no scopes required) in its Vercel project settings. -->
+<table align="center">
+  <tr>
+    <td><img src="https://github-readme-stats-dun-ten-43.vercel.app/api?username=mdsarfarazalam840&show_icons=true&count_private=true&theme=radical&hide_rank=true" alt="GitHub stats" /></td>
+    <td><img src="https://streak-stats.demolab.com?user=mdsarfarazalam840&theme=radical&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub streak" /></td>
+  </tr>
+</table>
+
+<!-- Activity graph. activity-graph.vercel.app is the live host of
+     github-readme-activity-graph; the old herokuapp / cyclic.sh hosts are gone. -->
+[![Md Sarfaraz Alam's GitHub activity graph](https://activity-graph.vercel.app/graph?username=mdsarfarazalam840&theme=react-dark)](https://github.com/Ashutosh00710/github-readme-activity-graph)
+
+<details>
+<summary>🧊 3D contribution calendar, ⏳ year progress and 🤖 AI insights</summary>
+
+<!-- Generated in-repo by .github/workflows/profile-3d.yml, no third-party host
+     involved. Swap the filename for another style:
+     profile-night-rainbow  profile-night-view  profile-night-green  profile-gitblock
+     profile-green  profile-green-animate  profile-season  profile-season-animate
+     profile-south-season  profile-south-season-animate -->
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="Md Sarfaraz Alam's 3D contribution calendar" width="100%" />
 </p>
 
 <!-- YEAR_PROGRESS_START -->
@@ -19,216 +99,10 @@
 [ ⡿⡿⡿⡿⡿⡿⡿⡿⡿⡿⡿⡿⠂⠀⠀⠀ ] 75.94%
 <Deploying bar...>
 ```
-
-[![GitHub](https://img.shields.io/badge/GitHub-151515?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mdsarfarazalam840)
-*⚡ CI monitored; status auto-updates.*
-
 <!-- YEAR_PROGRESS_END -->
 
-<!-- Neofetch-style card. Numbers are refreshed daily in-repo by
-     .github/workflows/neofetch-card.yml, so nothing here depends on a
-     third-party host that can go down. To change what the card says, edit the
-     LINES list in tools/build_neofetch_svg.py and re-run it. Raw URLs (not
-     relative paths) are required for the dark/light swap to work. -->
-<a href="https://github.com/mdsarfarazalam840/mdsarfarazalam840">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdsarfarazalam840/mdsarfarazalam840/main/dark_mode.svg">
-    <img alt="Md Sarfaraz Alam's GitHub profile card" src="https://raw.githubusercontent.com/mdsarfarazalam840/mdsarfarazalam840/main/light_mode.svg" width="100%">
-  </picture>
-</a>
-
-
-![background.png](./images/github-front.jpg)
-
-
-![-------------------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
-
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=Hey+Its+me+👋;Md+Sarfaraz+Alam;An+Open+Source+Enthusiast+🔥;A+good+learner+👼;Loves+to+Build+Projects+🛠;and+Travel+✈️;">
-</p>
-
-![---------------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png)
-
-![background.png](./images/predator-back.jpg)
-
-<p align="center">
-  <img src="https://github-profile-trophy-ecru-ten.vercel.app/api/profile?username=mdsarfarazalam840&theme=onedark&column=-1&no-bg=true&no-frame=true" />
-</p>
-
-<!-- 
-![trophy](https://github-profile-trophy-ecru-ten.vercel.app/api/profile?username=mdsarfarazalam840&theme=onedark&column=-1&no-bg=true&no-frame=true)
--->
-
-<br>
-
-![---------------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png)
-
-<!-- Technical Skills -->
-
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![JAVA](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![MYSQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white) ![JQUERY](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white) ![GIT](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![XAMPP](https://img.shields.io/badge/Xampp-F37623?style=for-the-badge&logo=xampp&logoColor=white) ![DIGITALOCEAN](https://img.shields.io/badge/Digital_Ocean-0080FF?style=for-the-badge&logo=DigitalOcean&logoColor=white) ![GOOGLECLOUD](https://img.shields.io/badge/Google_chrome-4285F4?style=for-the-badge&logo=Google-chrome&logoColor=white) ![TORBROWSER](https://img.shields.io/badge/Tor_Browser-7D4698?style=for-the-badge&logo=Tor-Browser&logoColor=white) ![WINDOWS](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white) ![LINUX](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![KALILINUX](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white) ![COLAB](https://img.shields.io/badge/Colab-F9AB00?style=for-the-badge&logo=googlecolab&color=525252) ![NOTEPAD++](https://img.shields.io/badge/Notepad++-90E59A.svg?style=for-the-badge&logo=notepad%2B%2B&logoColor=black) ![ANDROIDSTUDIO](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white) 
-![AZURE](https://img.shields.io/badge/AZURE-007ec6?style=for-the-badge&logo=azure&logoColor=%232496ED) 
-![DOCKER](https://img.shields.io/badge/DOCKER-007ec6?style=for-the-badge&logo=docker&logoColor=%232496ED)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-%23000000?style=for-the-badge&logo=kubernetes)
-
-
-![-------------------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
-
-
-<!-- Self-hosted instance, because the public github-readme-stats.vercel.app is
-     permanently 503 DEPLOYMENT_PAUSED. This instance needs a PAT_1 env var
-     (GitHub PAT, no scopes required) in its Vercel project settings. -->
-<p align="center"><img align="center" src="https://github-readme-stats-dun-ten-43.vercel.app/api?username=mdsarfarazalam840&show_icons=true&count_private=true&theme=radical" />
-
-
-<!-- streak-stats.demolab.com is the maintained home; the old herokuapp host died with Heroku's free tier. -->
-<p align="center"><img align="center" src="https://streak-stats.demolab.com?user=mdsarfarazalam840&theme=radical&date_format=M%20j%5B%2C%20Y%5D" />
-
-
-<!-- Activity graph. The upstream host github-readme-activity-graph.vercel.app now returns
-     402 DEPLOYMENT_DISABLED, and the old herokuapp / cyclic.sh hosts are gone.
-     activity-graph.vercel.app runs the same service and is live.
-     Instant fallbacks if this one ever dies, in order of preference:
-       1. https://github-activity-graph.vercel.app/graph?username=...   (identical output)
-       2. https://ghchart.rshah.org/mdsarfarazalam840                   (year heatmap, different look)
-       3. Deploy your own: github.com/Ashutosh00710/github-readme-activity-graph (env var: TOKEN) -->
-[![Md Sarfaraz Alam's GitHub activity graph](https://activity-graph.vercel.app/graph?username=mdsarfarazalam840&theme=react-dark)](https://github.com/Ashutosh00710/github-readme-activity-graph)
-
-<h3 align="center">🧊 3D Contribution Calendar</h3>
-
-<!-- Generated in-repo by .github/workflows/profile-3d.yml, so there is no third-party
-     host that can go down. Swap the filename for a different style:
-       profile-night-rainbow  profile-night-view   profile-night-green
-       profile-gitblock       profile-green        profile-green-animate
-       profile-season         profile-season-animate
-       profile-south-season   profile-south-season-animate
-     Run the workflow once (Actions -> 3D Contribution Calendar -> Run workflow)
-     to create the file before this image will render. -->
-<p align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="Md Sarfaraz Alam's 3D contribution calendar" width="100%" />
-</p>
-
-![---------------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png)
-  
-
-  ![connect-with-me.png](./images/with-me.png)
-
- <p align="center">
-   <a href="https://discordapp.com/users/MdSarfaraz#0520" target="blank"><img align="center" src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" alt="mdsarfarazalam840"></a> <a href="https://www.linkedin.com/in/md-alam-bb809240/" target="blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="mdsarfarazalam_linkedin"></a>  
-   
-<br>
-<br>
-<a href="https://twitter.com/MdSarfaraz840" target="blank"><img src="https://img.shields.io/twitter/follow/MdSarfaraz840?logo=twitter&style=for-the-badge" alt="MdSarfarazAlam" /></a>
-</p>  
-  
-![---------------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png)
-  
-<!--
-**mdsarfarazalam840/mdsarfarazalam840** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-
-
-
-
-
-<!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-259%20hrs%2035%20mins-blue?style=flat)
-
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-186%20hrs%2047%20mins-blue?style=flat)
-
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-3.74%20million%20lines%20of%20code-blue?style=flat)
-
-**🐱 My GitHub Data** 
-
-> 📦 129.4 kB Used in GitHub's Storage 
- > 
-> 🏆 425 Contributions in the Year 2026
- > 
-> 💼 Opted to Hire
- > 
-> 📜 146 Public Repositories 
- > 
-> 🔑 1 Private Repositories 
- > 
-**I'm an Early 🐤** 
-
-```text
-🌞 Morning                316 commits         ██████░░░░░░░░░░░░░░░░░░░   24.69 % 
-🌆 Daytime                409 commits         ████████░░░░░░░░░░░░░░░░░   31.95 % 
-🌃 Evening                471 commits         █████████░░░░░░░░░░░░░░░░   36.80 % 
-🌙 Night                  84 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.56 % 
-```
-📅 **I'm Most Productive on Sunday** 
-
-```text
-Monday                   150 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.72 % 
-Tuesday                  215 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.80 % 
-Wednesday                245 commits         █████░░░░░░░░░░░░░░░░░░░░   19.14 % 
-Thursday                 65 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.08 % 
-Friday                   125 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.77 % 
-Saturday                 201 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.70 % 
-Sunday                   279 commits         █████░░░░░░░░░░░░░░░░░░░░   21.80 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: Asia/Kolkata
-
-💬 Programming Languages: 
-No Activity Tracked This Week
-
-🔥 Editors: 
-No Activity Tracked This Week
-
-🐱‍💻 Projects: 
-No Activity Tracked This Week
-
-💻 Operating System: 
-No Activity Tracked This Week
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-No AI Coding Activity Tracked This Week
-```
-
-**I Mostly Code in JavaScript** 
-
-```text
-JavaScript               15 repos            ████████░░░░░░░░░░░░░░░░░   32.61 % 
-TypeScript               8 repos             ████░░░░░░░░░░░░░░░░░░░░░   17.39 % 
-HTML                     3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.52 % 
-MDX                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.17 % 
-Astro                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.17 % 
-```
-
-
-
-
- Last Updated on 05/10/2026 05:15:37 UTC
-<!--END_SECTION:waka-->
-
-
-
 ## 🤖 AI Insights
-
-> This section is automatically generated using AI every 6 hours ⚡
-
+> Automatically generated using AI every 6 hours ⚡
 
 ## 🧠 AI Suggestions
 <!-- AI_SUGGESTIONS_START -->
@@ -252,30 +126,83 @@ AI provider did not respond in time. Basic health of this function is OK, and Gi
 AI provider did not respond in time. Basic health of this function is OK, and GitHub profile fetch worked.
 <!-- AI_IMPROVEMENTS_END -->
 
-
 ## 📊 Weekly AI Report
 
 <!-- WEEKLY_REPORT_START -->
 
 <!-- WEEKLY_REPORT_END -->
 
-
-
-
+</details>
 
 ---
-### :zap: Recent Activity
-[![Saif's WakaTime stats](https://github-readme-stats-dun-ten-43.vercel.app/api/wakatime?username=mdsarfarazalam840&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+
+## ⏱ WakaTime
+
+<!-- streak-stats.demolab.com is the maintained host; the old herokuapp host died with Heroku's free tier. -->
+<p align="center"><img src="https://github-readme-stats-dun-ten-43.vercel.app/api/wakatime?username=mdsarfarazalam840&layout=compact&theme=radical" alt="WakaTime stats" /></p>
+
+<!-- Updated daily by .github/workflows/Update-stats.yml (Waka Readme). -->
+<!--START_SECTION:waka-->
+![Code Time](http://img.shields.io/badge/Code%20Time-259%20hrs%2035%20mins-blue?style=flat)
+
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-3.74%20million%20lines%20of%20code-blue?style=flat)
+
+**🐱 My GitHub Data**
+
+> 📦 129.4 kB Used in GitHub's Storage
+>
+> 🏆 425 Contributions in the Year 2026
+>
+> 💼 Opted to Hire
+>
+> 📜 146 Public Repositories
+>
+> 🔑 1 Private Repositories
+
+**I'm an Early 🐤**
+
+```text
+🌞 Morning                316 commits         ██████░░░░░░░░░░░░░░░░░░░   24.69 %
+🌆 Daytime                409 commits         ████████░░░░░░░░░░░░░░░░░   31.95 %
+🌃 Evening                471 commits         █████████░░░░░░░░░░░░░░░░   36.80 %
+🌙 Night                  84 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.56 %
+```
+
+**I Mostly Code in JavaScript**
+
+```text
+JavaScript               15 repos            ████████░░░░░░░░░░░░░░░░░   32.61 %
+TypeScript               8 repos             ████░░░░░░░░░░░░░░░░░░░░░   17.39 %
+HTML                     3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.52 %
+MDX                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.17 %
+Astro                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.17 %
+```
+
+Last Updated on 05/10/2026 05:15:37 UTC
+<!--END_SECTION:waka-->
+
+---
+
+## 🤝 Connect
+
+<p align="center">
+  <a href="https://github.com/mdsarfarazalam840"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/md-alam-bb809240/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:md.sarfarazalam840@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+</p>
+
+<p align="center">📫 md.sarfarazalam840@gmail.com</p>
+
+<!-- Recent activity, updated by .github/workflows/update-recent-stats.yml -->
+<details>
+<summary>⚡ Recent activity</summary>
 
 <!--START_SECTION:activity-->
 
 <!--END_SECTION:activity-->
----
 
-![Alt text](https://spotify-recently-played-readme.vercel.app/api?user=oj1xerhb9fby7dckdhp0yw3no&unique={true|1|on|yes})
-
+</details>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mdsarfarazalam840/mdsarfarazalam840/refs/heads/main/thankyou%20RJ.svg" alt="Thanks for Visiting..." width="100%" />
+  <img src="https://raw.githubusercontent.com/mdsarfarazalam840/mdsarfarazalam840/refs/heads/main/thankyou-rj.svg.svg" alt="Thanks for visiting..." width="100%" />
 </p>
-
