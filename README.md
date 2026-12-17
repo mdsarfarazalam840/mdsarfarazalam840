@@ -95,10 +95,14 @@
 
 <!-- YEAR_PROGRESS_START -->
 ```
-[ ☣️ Year Progress | 2026-12-17 12:19:56 ]
-[ ⡿⡿⡿⡿⡿⡿⡿⡿⡿⡿⡿⡿⡿⡿⡿⠆ ] 96.03%
-<Bypassing firewall...>
+[ ☣️ Year Progress | 2026-12-17 21:45:44 ]
+[ ⡿⡿⡿⡿⡿⡿⡿⡿⡿⡿⡿⡿⡿⡿⡿⠇ ] 96.14%
+<Injecting code...>
 ```
+
+[![GitHub](https://img.shields.io/badge/GitHub-151515?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mdsarfarazalam840)
+*⚡ CI monitored; status auto-updates.*
+
 <!-- YEAR_PROGRESS_END -->
 
 ## 🤖 AI Insights
