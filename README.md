@@ -192,5 +192,5 @@ Last Updated on 05/10/2026 05:15:37 UTC
 </details>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mdsarfarazalam840/mdsarfarazalam840/refs/heads/main/thankyou-rj.svg.svg" alt="Thanks for visiting..." width="100%" />
+  <img src="https://raw.githubusercontent.com/mdsarfarazalam840/mdsarfarazalam840/refs/heads/main/thankyou-rj.svg" alt="Thanks for visiting..." width="100%" />
 </p>
