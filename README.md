@@ -148,11 +148,11 @@ Here are some ideas to get you started:
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-247%20hrs%2033%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-5.00%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-5.07%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 202.4 kB Used in GitHub's Storage 
+> 📦 202.8 kB Used in GitHub's Storage 
  > 
 > 🏆 581 Contributions in the Year 2026
  > 
@@ -165,21 +165,21 @@ Here are some ideas to get you started:
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                455 commits         ██████░░░░░░░░░░░░░░░░░░░   24.46 % 
-🌆 Daytime                515 commits         ███████░░░░░░░░░░░░░░░░░░   27.69 % 
-🌃 Evening                784 commits         ███████████░░░░░░░░░░░░░░   42.15 % 
-🌙 Night                  106 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.70 % 
+🌞 Morning                459 commits         ██████░░░░░░░░░░░░░░░░░░░   24.49 % 
+🌆 Daytime                520 commits         ███████░░░░░░░░░░░░░░░░░░   27.75 % 
+🌃 Evening                789 commits         ███████████░░░░░░░░░░░░░░   42.10 % 
+🌙 Night                  106 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.66 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   194 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.43 % 
-Tuesday                  279 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.00 % 
-Wednesday                405 commits         █████░░░░░░░░░░░░░░░░░░░░   21.77 % 
-Thursday                 72 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   03.87 % 
-Friday                   200 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.75 % 
-Saturday                 298 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.02 % 
-Sunday                   412 commits         ██████░░░░░░░░░░░░░░░░░░░   22.15 % 
+Monday                   199 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.62 % 
+Tuesday                  282 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.05 % 
+Wednesday                405 commits         █████░░░░░░░░░░░░░░░░░░░░   21.61 % 
+Thursday                 72 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   03.84 % 
+Friday                   200 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.67 % 
+Saturday                 301 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.06 % 
+Sunday                   415 commits         ██████░░░░░░░░░░░░░░░░░░░   22.15 % 
 ```
 
 
@@ -189,46 +189,47 @@ Sunday                   412 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-TypeScript               1 hr 27 mins        █████████░░░░░░░░░░░░░░░░   36.20 % 
-Bash                     1 hr 2 mins         ██████░░░░░░░░░░░░░░░░░░░   25.84 % 
-JSON                     49 mins             █████░░░░░░░░░░░░░░░░░░░░   20.36 % 
-Python                   24 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.27 % 
-Other                    17 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.15 % 
+Bash                     1 hr 2 mins         ██████░░░░░░░░░░░░░░░░░░░   25.63 % 
+TypeScript               58 mins             ██████░░░░░░░░░░░░░░░░░░░   24.00 % 
+Other                    57 mins             ██████░░░░░░░░░░░░░░░░░░░   23.67 % 
+JSON                     28 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.72 % 
+Python                   24 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.17 % 
 
 🔥 Editors: 
-Opencode Cli             2 hrs 17 mins       ██████████████░░░░░░░░░░░   56.78 % 
-VS Code                  1 hr 44 mins        ███████████░░░░░░░░░░░░░░   43.22 % 
+VS Code                  2 hrs 3 mins        █████████████░░░░░░░░░░░░   50.35 % 
+Opencode Cli             2 hrs 1 min         ████████████░░░░░░░░░░░░░   49.65 % 
 
 🐱‍💻 Projects: 
-what-if                  1 hr 59 mins        ████████████░░░░░░░░░░░░░   49.19 % 
-youtube-automation       1 hr 22 mins        ████████░░░░░░░░░░░░░░░░░   33.85 % 
-Unknown Project          23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.85 % 
-telegram_copier          17 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.10 % 
+youtube-automation       1 hr 22 mins        ████████░░░░░░░░░░░░░░░░░   33.52 % 
+what-if                  1 hr 16 mins        ████████░░░░░░░░░░░░░░░░░   31.13 % 
+what-if-studio           40 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.59 % 
+telegram_copier          25 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.36 % 
+Unknown Project          9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.73 % 
 
 💻 Operating System: 
-Windows                  4 hrs 2 mins        █████████████████████████   100.00 % 
+Windows                  4 hrs 4 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 37 mins (65.06%)
+⏱ AI Coding Time: 2 hrs 20 mins (57.4%)
 
-✍️ 3,724 lines written by AI, 1,671 lines written by hand (69.03% AI-written)
+✍️ 2,392 lines written by AI, 1,671 lines written by hand (58.87% AI-written)
 
-🔤 1,407,306 Input Tokens, 324,436 Output Tokens
+🔤 1,298,953 Input Tokens, 384,307 Output Tokens
 
-💵 $139.64 Estimated AI Cost This Week
+💵 $159.25 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 6 AI Prompts
+🧠 4 AI Sessions, 9 AI Prompts
 
-DeepSeek                 3,731 lines         █████████████████████████   100.00 % 
+DeepSeek                 2,398 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 69.03% of written lines came from AI
-📝 Concise Prompter — average 164 characters per prompt
+⚖️ Balanced with AI — 58.87% of written lines came from AI
+📝 Concise Prompter — average 114 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 31.16% of changed lines were hand-edited
+🚀 High AI Trust — 41.33% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
@@ -244,7 +245,7 @@ MDX                      1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 16/12/2026 11:38:04 UTC
+ Last Updated on 17/12/2026 05:32:58 UTC
 <!--END_SECTION:waka-->
 
 
