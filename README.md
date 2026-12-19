@@ -135,7 +135,7 @@
 
 <!-- Updated daily by .github/workflows/Update-stats.yml (Waka Readme). -->
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-329%20hrs%2041%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-329%20hrs%2049%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-248%20hrs%2014%20mins-blue?style=flat)
 
@@ -143,9 +143,9 @@
 
 **🐱 My GitHub Data** 
 
-> 📦 203.9 kB Used in GitHub's Storage 
+> 📦 206.2 kB Used in GitHub's Storage 
  > 
-> 🏆 586 Contributions in the Year 2026
+> 🏆 587 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -180,47 +180,47 @@ Sunday                   396 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-TypeScript               58 mins             █████████░░░░░░░░░░░░░░░░   37.77 % 
-Other                    42 mins             ███████░░░░░░░░░░░░░░░░░░   27.17 % 
-JSON                     22 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.25 % 
-Markdown                 19 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.74 % 
-Bash                     12 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.79 % 
+Other                    1 hr 18 mins        ███████████████░░░░░░░░░░   60.67 % 
+Markdown                 19 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.40 % 
+JSON                     13 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.55 % 
+Bash                     12 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.41 % 
+TypeScript               4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.63 % 
 
 🔥 Editors: 
-Opencode Cli             1 hr 46 mins        █████████████████░░░░░░░░   68.13 % 
-VS Code                  49 mins             ████████░░░░░░░░░░░░░░░░░   31.87 % 
+Opencode Cli             1 hr 18 mins        ███████████████░░░░░░░░░░   60.63 % 
+VS Code                  50 mins             ██████████░░░░░░░░░░░░░░░   39.37 % 
 
 🐱‍💻 Projects: 
-what-if                  1 hr                ██████████░░░░░░░░░░░░░░░   38.91 % 
-what-if-studio           40 mins             ███████░░░░░░░░░░░░░░░░░░   26.10 % 
-telegram_copier          25 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.30 % 
-Unknown Project          9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.87 % 
-mdsarfarazalam840        8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.46 % 
+what-if-studio           1 hr 16 mins        ███████████████░░░░░░░░░░   59.38 % 
+telegram_copier          25 mins             █████░░░░░░░░░░░░░░░░░░░░   19.70 % 
+mdsarfarazalam840        8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.60 % 
+Neural_cloud             8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.42 % 
+what-if                  6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.92 % 
 
 💻 Operating System: 
-Windows                  2 hrs 35 mins       █████████████████████████   100.00 % 
+Windows                  2 hrs 8 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 50 mins (70.88%)
+⏱ AI Coding Time: 1 hr 22 mins (64.3%)
 
-✍️ 2,392 lines written by AI, 1,243 lines written by hand (65.8% AI-written)
+✍️ 0 lines written by AI, 1,243 lines written by hand (0.0% AI-written)
 
-🔤 1,271,443 Input Tokens, 373,149 Output Tokens
+🔤 739,434 Input Tokens, 254,042 Output Tokens
 
-💵 $154.17 Estimated AI Cost This Week
+💵 $110.45 Estimated AI Cost This Week
 
 🧠 3 AI Sessions, 8 AI Prompts
 
-DeepSeek                 2,398 lines         █████████████████████████   100.00 % 
+DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 65.8% of written lines came from AI
-📝 Concise Prompter — average 30 characters per prompt
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📝 Concise Prompter — average 21 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 38.04% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
@@ -236,7 +236,7 @@ MDX                      1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 18/12/2026 04:58:05 UTC
+ Last Updated on 19/12/2026 04:51:01 UTC
 <!--END_SECTION:waka-->
 
 ---
