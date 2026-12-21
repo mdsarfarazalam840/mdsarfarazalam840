@@ -135,7 +135,7 @@
 
 <!-- Updated daily by .github/workflows/Update-stats.yml (Waka Readme). -->
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-329%20hrs%2050%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-329%20hrs%2053%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-248%20hrs%2050%20mins-blue?style=flat)
 
@@ -143,7 +143,7 @@
 
 **🐱 My GitHub Data** 
 
-> 📦 213.8 kB Used in GitHub's Storage 
+> 📦 214.7 kB Used in GitHub's Storage 
  > 
 > 🏆 587 Contributions in the Year 2026
  > 
@@ -156,21 +156,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                454 commits         ██████░░░░░░░░░░░░░░░░░░░   25.26 % 
-🌆 Daytime                492 commits         ███████░░░░░░░░░░░░░░░░░░   27.38 % 
-🌃 Evening                755 commits         ███████████░░░░░░░░░░░░░░   42.01 % 
+🌞 Morning                454 commits         ██████░░░░░░░░░░░░░░░░░░░   25.25 % 
+🌆 Daytime                492 commits         ███████░░░░░░░░░░░░░░░░░░   27.36 % 
+🌃 Evening                756 commits         ███████████░░░░░░░░░░░░░░   42.05 % 
 🌙 Night                  96 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.34 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   194 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.80 % 
-Tuesday                  262 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.58 % 
-Wednesday                389 commits         █████░░░░░░░░░░░░░░░░░░░░   21.65 % 
+Monday                   194 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.79 % 
+Tuesday                  262 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.57 % 
+Wednesday                390 commits         █████░░░░░░░░░░░░░░░░░░░░   21.69 % 
 Thursday                 74 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.12 % 
 Friday                   199 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.07 % 
-Saturday                 283 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.75 % 
-Sunday                   396 commits         ██████░░░░░░░░░░░░░░░░░░░   22.04 % 
+Saturday                 283 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.74 % 
+Sunday                   396 commits         ██████░░░░░░░░░░░░░░░░░░░   22.02 % 
 ```
 
 
@@ -180,46 +180,46 @@ Sunday                   396 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Other                    1 hr 16 mins        ███████████████░░░░░░░░░░   61.05 % 
-Markdown                 19 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.83 % 
-JSON                     16 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.09 % 
-Bash                     12 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.68 % 
-CSV                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.34 % 
+Other                    1 hr 16 mins        ███████████████░░░░░░░░░░   60.35 % 
+Markdown                 19 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.65 % 
+JSON                     16 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.94 % 
+Bash                     13 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.72 % 
+CSV                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.33 % 
 
 🔥 Editors: 
-Opencode Cli             1 hr 15 mins        ███████████████░░░░░░░░░░   60.70 % 
-VS Code                  49 mins             ██████████░░░░░░░░░░░░░░░   39.30 % 
+Opencode Cli             1 hr 15 mins        ███████████████░░░░░░░░░░   60.00 % 
+VS Code                  50 mins             ██████████░░░░░░░░░░░░░░░   40.00 % 
 
 🐱‍💻 Projects: 
-what-if-studio           1 hr 16 mins        ███████████████░░░░░░░░░░   61.05 % 
-telegram_copier          28 mins             ██████░░░░░░░░░░░░░░░░░░░   22.50 % 
-mdsarfarazalam840        8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.79 % 
-Neural_cloud             8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.60 % 
-PowerfullWebsite         3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.44 % 
+what-if-studio           1 hr 16 mins        ███████████████░░░░░░░░░░   60.35 % 
+telegram_copier          28 mins             ██████░░░░░░░░░░░░░░░░░░░   22.24 % 
+mdsarfarazalam840        8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.71 % 
+Neural_cloud             8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.53 % 
+PowerfullWebsite         3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.41 % 
 
 💻 Operating System: 
-Windows                  2 hrs 5 mins        █████████████████████████   100.00 % 
+Windows                  2 hrs 6 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 16 mins (61.05%)
+⏱ AI Coding Time: 1 hr 16 mins (60.35%)
 
 ✍️ 0 lines written by AI, 1,237 lines written by hand (0.0% AI-written)
 
 🔤 730,464 Input Tokens, 245,345 Output Tokens
 
-💵 $105.85 Estimated AI Cost This Week
+💵 $106.01 Estimated AI Cost This Week
 
-🧠 2 AI Sessions, 5 AI Prompts
+🧠 2 AI Sessions, 23 AI Prompts
 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 25 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
+📝 Concise Prompter — average 12 characters per prompt
+🔁 Iterative Prompter — average 12 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
@@ -236,7 +236,7 @@ MDX                      1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 20/12/2026 04:39:56 UTC
+ Last Updated on 21/12/2026 05:05:32 UTC
 <!--END_SECTION:waka-->
 
 ---
