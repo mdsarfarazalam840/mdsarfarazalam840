@@ -135,7 +135,7 @@
 
 <!-- Updated daily by .github/workflows/Update-stats.yml (Waka Readme). -->
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-329%20hrs%2053%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-329%20hrs%2054%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-248%20hrs%2050%20mins-blue?style=flat)
 
@@ -143,7 +143,7 @@
 
 **🐱 My GitHub Data** 
 
-> 📦 214.7 kB Used in GitHub's Storage 
+> 📦 216.1 kB Used in GitHub's Storage 
  > 
 > 🏆 587 Contributions in the Year 2026
  > 
@@ -180,33 +180,32 @@ Sunday                   396 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Other                    1 hr 16 mins        ███████████████░░░░░░░░░░   60.35 % 
-Markdown                 19 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.65 % 
-JSON                     16 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.94 % 
-Bash                     13 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.72 % 
-CSV                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.33 % 
+Other                    1 hr 16 mins        █████████████████░░░░░░░░   69.85 % 
+Markdown                 19 mins             █████░░░░░░░░░░░░░░░░░░░░   18.11 % 
+JSON                     11 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.60 % 
+Bash                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.44 % 
 
 🔥 Editors: 
-Opencode Cli             1 hr 15 mins        ███████████████░░░░░░░░░░   60.00 % 
-VS Code                  50 mins             ██████████░░░░░░░░░░░░░░░   40.00 % 
+Opencode Cli             1 hr 15 mins        █████████████████░░░░░░░░   69.44 % 
+VS Code                  33 mins             ████████░░░░░░░░░░░░░░░░░   30.56 % 
 
 🐱‍💻 Projects: 
-what-if-studio           1 hr 16 mins        ███████████████░░░░░░░░░░   60.35 % 
-telegram_copier          28 mins             ██████░░░░░░░░░░░░░░░░░░░   22.24 % 
-mdsarfarazalam840        8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.71 % 
-Neural_cloud             8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.53 % 
-PowerfullWebsite         3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.41 % 
+what-if-studio           1 hr 16 mins        █████████████████░░░░░░░░   69.85 % 
+telegram_copier          10 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.01 % 
+mdsarfarazalam840        8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.77 % 
+Neural_cloud             8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.56 % 
+PowerfullWebsite         3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.79 % 
 
 💻 Operating System: 
-Windows                  2 hrs 6 mins        █████████████████████████   100.00 % 
+Windows                  1 hr 49 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 16 mins (60.35%)
+⏱ AI Coding Time: 1 hr 16 mins (69.85%)
 
-✍️ 0 lines written by AI, 1,237 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
 🔤 730,464 Input Tokens, 245,345 Output Tokens
 
@@ -217,7 +216,7 @@ Windows                  2 hrs 6 mins        ███████████�
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
 📝 Concise Prompter — average 12 characters per prompt
 🔁 Iterative Prompter — average 12 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
@@ -236,7 +235,7 @@ MDX                      1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 21/12/2026 05:05:32 UTC
+ Last Updated on 22/12/2026 06:25:00 UTC
 <!--END_SECTION:waka-->
 
 ---
