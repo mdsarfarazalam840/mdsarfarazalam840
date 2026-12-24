@@ -143,13 +143,13 @@
 
 **🐱 My GitHub Data** 
 
-> 📦 216.5 kB Used in GitHub's Storage 
+> 📦 216.4 kB Used in GitHub's Storage 
  > 
-> 🏆 587 Contributions in the Year 2026
+> 🏆 589 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
-> 📜 151 Public Repositories 
+> 📜 152 Public Repositories 
  > 
 > 🔑 2 Private Repositories 
  > 
@@ -180,62 +180,62 @@ Sunday                   396 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Other                    1 hr 16 mins        █████████████████░░░░░░░░   69.85 % 
-Markdown                 19 mins             █████░░░░░░░░░░░░░░░░░░░░   18.11 % 
-JSON                     11 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.60 % 
-Bash                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.44 % 
+Other                    47 mins             ████████████████████░░░░░   78.14 % 
+Markdown                 8 mins              ███░░░░░░░░░░░░░░░░░░░░░░   13.86 % 
+JSON                     3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.62 % 
+Bash                     1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.37 % 
 
 🔥 Editors: 
-Opencode Cli             1 hr 15 mins        █████████████████░░░░░░░░   69.44 % 
-VS Code                  33 mins             ████████░░░░░░░░░░░░░░░░░   30.56 % 
+Opencode Cli             35 mins             ██████████████░░░░░░░░░░░   57.69 % 
+VS Code                  25 mins             ███████████░░░░░░░░░░░░░░   42.31 % 
 
 🐱‍💻 Projects: 
-what-if-studio           1 hr 16 mins        █████████████████░░░░░░░░   69.85 % 
-telegram_copier          10 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.01 % 
-mdsarfarazalam840        8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.77 % 
-Neural_cloud             8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.56 % 
-PowerfullWebsite         3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.79 % 
+what-if-studio           35 mins             ███████████████░░░░░░░░░░   58.42 % 
+service-ownership-lab    12 mins             █████░░░░░░░░░░░░░░░░░░░░   19.73 % 
+mdsarfarazalam840        8 mins              ███░░░░░░░░░░░░░░░░░░░░░░   13.86 % 
+telegram_copier          2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.58 % 
+Quran-website            1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.37 % 
 
 💻 Operating System: 
-Windows                  1 hr 49 mins        █████████████████████████   100.00 % 
+Windows                  1 hr 1 min          █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 16 mins (69.85%)
+⏱ AI Coding Time: 47 mins (78.14%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 730,464 Input Tokens, 245,345 Output Tokens
+🔤 352,874 Input Tokens, 74,901 Output Tokens
 
-💵 $106.01 Estimated AI Cost This Week
+💵 $31.37 Estimated AI Cost This Week
 
-🧠 2 AI Sessions, 23 AI Prompts
+🧠 2 AI Sessions, 9 AI Prompts
 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 12 characters per prompt
-🔁 Iterative Prompter — average 12 prompts per session
+📝 Concise Prompter — average 251 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
 
 ```text
-JavaScript               15 repos            ████████░░░░░░░░░░░░░░░░░   30.61 % 
-Python                   13 repos            ███████░░░░░░░░░░░░░░░░░░   26.53 % 
-TypeScript               9 repos             █████░░░░░░░░░░░░░░░░░░░░   18.37 % 
-HTML                     4 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.16 % 
-MDX                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.04 % 
+JavaScript               15 repos            ████████░░░░░░░░░░░░░░░░░   30.00 % 
+Python                   14 repos            ███████░░░░░░░░░░░░░░░░░░   28.00 % 
+TypeScript               9 repos             ████░░░░░░░░░░░░░░░░░░░░░   18.00 % 
+HTML                     4 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.00 % 
+MDX                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   02.00 % 
 ```
 
 
 
 
- Last Updated on 23/12/2026 05:44:24 UTC
+ Last Updated on 24/12/2026 05:47:57 UTC
 <!--END_SECTION:waka-->
 
 ---
