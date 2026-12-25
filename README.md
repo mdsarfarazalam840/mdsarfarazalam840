@@ -137,13 +137,13 @@
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-329%20hrs%2054%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-248%20hrs%2050%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-249%20hrs%202%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-4.99%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 216.4 kB Used in GitHub's Storage 
+> 📦 218.3 kB Used in GitHub's Storage 
  > 
 > 🏆 589 Contributions in the Year 2026
  > 
@@ -180,30 +180,29 @@ Sunday                   396 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Other                    47 mins             ████████████████████░░░░░   78.14 % 
-Markdown                 8 mins              ███░░░░░░░░░░░░░░░░░░░░░░   13.86 % 
-JSON                     3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.62 % 
-Bash                     1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.37 % 
+Other                    47 mins             ███████████████████████░░   90.72 % 
+JSON                     3 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.53 % 
+Bash                     1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.75 % 
 
 🔥 Editors: 
-Opencode Cli             35 mins             ██████████████░░░░░░░░░░░   57.69 % 
-VS Code                  25 mins             ███████████░░░░░░░░░░░░░░   42.31 % 
+Opencode Cli             35 mins             █████████████████░░░░░░░░   66.97 % 
+VS Code                  17 mins             ████████░░░░░░░░░░░░░░░░░   33.03 % 
 
 🐱‍💻 Projects: 
-what-if-studio           35 mins             ███████████████░░░░░░░░░░   58.42 % 
-service-ownership-lab    12 mins             █████░░░░░░░░░░░░░░░░░░░░   19.73 % 
-mdsarfarazalam840        8 mins              ███░░░░░░░░░░░░░░░░░░░░░░   13.86 % 
-telegram_copier          2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.58 % 
-Quran-website            1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.37 % 
+what-if-studio           35 mins             █████████████████░░░░░░░░   67.82 % 
+service-ownership-lab    12 mins             ██████░░░░░░░░░░░░░░░░░░░   22.90 % 
+telegram_copier          2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.31 % 
+Quran-website            1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.75 % 
+3d-portfolio             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.22 % 
 
 💻 Operating System: 
-Windows                  1 hr 1 min          █████████████████████████   100.00 % 
+Windows                  52 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 47 mins (78.14%)
+⏱ AI Coding Time: 47 mins (90.72%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
@@ -219,7 +218,7 @@ DeepSeek                 0 lines             ░░░░░░░░░░░�
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
 📝 Concise Prompter — average 251 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
@@ -235,7 +234,7 @@ MDX                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 24/12/2026 05:47:57 UTC
+ Last Updated on 25/12/2026 05:36:58 UTC
 <!--END_SECTION:waka-->
 
 ---
