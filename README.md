@@ -143,9 +143,9 @@
 
 **🐱 My GitHub Data** 
 
-> 📦 218.3 kB Used in GitHub's Storage 
+> 📦 220.4 kB Used in GitHub's Storage 
  > 
-> 🏆 589 Contributions in the Year 2026
+> 🏆 591 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -156,21 +156,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                454 commits         ██████░░░░░░░░░░░░░░░░░░░   25.25 % 
-🌆 Daytime                492 commits         ███████░░░░░░░░░░░░░░░░░░   27.36 % 
-🌃 Evening                756 commits         ███████████░░░░░░░░░░░░░░   42.05 % 
+🌞 Morning                454 commits         ██████░░░░░░░░░░░░░░░░░░░   25.24 % 
+🌆 Daytime                492 commits         ███████░░░░░░░░░░░░░░░░░░   27.35 % 
+🌃 Evening                757 commits         ███████████░░░░░░░░░░░░░░   42.08 % 
 🌙 Night                  96 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.34 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   194 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.79 % 
-Tuesday                  262 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.57 % 
-Wednesday                390 commits         █████░░░░░░░░░░░░░░░░░░░░   21.69 % 
-Thursday                 74 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.12 % 
-Friday                   199 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.07 % 
-Saturday                 283 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.74 % 
-Sunday                   396 commits         ██████░░░░░░░░░░░░░░░░░░░   22.02 % 
+Monday                   194 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.78 % 
+Tuesday                  262 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.56 % 
+Wednesday                390 commits         █████░░░░░░░░░░░░░░░░░░░░   21.68 % 
+Thursday                 74 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.11 % 
+Friday                   200 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.12 % 
+Saturday                 283 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.73 % 
+Sunday                   396 commits         ██████░░░░░░░░░░░░░░░░░░░   22.01 % 
 ```
 
 
@@ -180,43 +180,38 @@ Sunday                   396 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Other                    47 mins             ███████████████████████░░   90.72 % 
-JSON                     3 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.53 % 
-Bash                     1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.75 % 
+Other                    12 mins             ██████████████████░░░░░░░   73.96 % 
+JSON                     2 mins              ████░░░░░░░░░░░░░░░░░░░░░   17.15 % 
+Bash                     1 min               ██░░░░░░░░░░░░░░░░░░░░░░░   08.89 % 
 
 🔥 Editors: 
-Opencode Cli             35 mins             █████████████████░░░░░░░░   66.97 % 
-VS Code                  17 mins             ████████░░░░░░░░░░░░░░░░░   33.03 % 
+VS Code                  16 mins             █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-what-if-studio           35 mins             █████████████████░░░░░░░░   67.82 % 
-service-ownership-lab    12 mins             ██████░░░░░░░░░░░░░░░░░░░   22.90 % 
-telegram_copier          2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.31 % 
-Quran-website            1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.75 % 
-3d-portfolio             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.22 % 
+service-ownership-lab    12 mins             ██████████████████░░░░░░░   73.96 % 
+telegram_copier          2 mins              ████░░░░░░░░░░░░░░░░░░░░░   17.15 % 
+Quran-website            1 min               ██░░░░░░░░░░░░░░░░░░░░░░░   08.89 % 
 
 💻 Operating System: 
-Windows                  52 mins             █████████████████████████   100.00 % 
+Windows                  16 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 47 mins (90.72%)
+⏱ AI Coding Time: 12 mins (73.96%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 352,874 Input Tokens, 74,901 Output Tokens
+🔤 0 Input Tokens, 0 Output Tokens
 
-💵 $31.37 Estimated AI Cost This Week
+💵 $0.00 Estimated AI Cost This Week
 
 🧠 2 AI Sessions, 9 AI Prompts
 
-DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 251 characters per prompt
+📝 Concise Prompter — average 250 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
@@ -234,7 +229,7 @@ MDX                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 25/12/2026 05:36:58 UTC
+ Last Updated on 26/12/2026 05:32:58 UTC
 <!--END_SECTION:waka-->
 
 ---
