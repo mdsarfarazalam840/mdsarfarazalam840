@@ -135,7 +135,7 @@
 
 <!-- Updated daily by .github/workflows/Update-stats.yml (Waka Readme). -->
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-329%20hrs%2054%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-329%20hrs%2055%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-249%20hrs%202%20mins-blue?style=flat)
 
@@ -145,11 +145,11 @@
 
 > 📦 221.6 kB Used in GitHub's Storage 
  > 
-> 🏆 598 Contributions in the Year 2026
+> 🏆 603 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
-> 📜 154 Public Repositories 
+> 📜 156 Public Repositories 
  > 
 > 🔑 2 Private Repositories 
  > 
@@ -180,26 +180,28 @@ Sunday                   398 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Other                    12 mins             ███████████████████████░░   92.94 % 
-Markdown                 0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   04.72 % 
-YAML                     0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   02.34 % 
+Other                    12 mins             ████████████░░░░░░░░░░░░░   48.31 % 
+Python                   11 mins             ████████████░░░░░░░░░░░░░   46.04 % 
+Markdown                 1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   04.44 % 
+YAML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.22 % 
 
 🔥 Editors: 
-VS Code                  13 mins             █████████████████████████   100.00 % 
+VS Code                  25 mins             █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-service-ownership-lab    12 mins             ███████████████████████░░   92.94 % 
-RAG-AI-Pro               0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   03.86 % 
-energy_realtime          0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   03.20 % 
+service-ownership-lab    12 mins             ████████████░░░░░░░░░░░░░   48.31 % 
+agent-sprite-forge       12 mins             ████████████░░░░░░░░░░░░░   48.03 % 
+RAG-AI-Pro               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   02.00 % 
+energy_realtime          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.66 % 
 
 💻 Operating System: 
-Windows                  13 mins             █████████████████████████   100.00 % 
+Windows                  25 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 12 mins (92.94%)
+⏱ AI Coding Time: 12 mins (48.31%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
@@ -219,17 +221,17 @@ Windows                  13 mins             ███████████�
 **I Mostly Code in JavaScript** 
 
 ```text
-JavaScript               16 repos            ████████░░░░░░░░░░░░░░░░░   31.37 % 
-Python                   14 repos            ███████░░░░░░░░░░░░░░░░░░   27.45 % 
-TypeScript               9 repos             ████░░░░░░░░░░░░░░░░░░░░░   17.65 % 
-HTML                     4 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.84 % 
-MDX                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.96 % 
+JavaScript               16 repos            ████████░░░░░░░░░░░░░░░░░   30.77 % 
+Python                   15 repos            ███████░░░░░░░░░░░░░░░░░░   28.85 % 
+TypeScript               9 repos             ████░░░░░░░░░░░░░░░░░░░░░   17.31 % 
+HTML                     4 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.69 % 
+MDX                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.92 % 
 ```
 
 
 
 
- Last Updated on 28/12/2026 05:52:45 UTC
+ Last Updated on 29/12/2026 06:54:05 UTC
 <!--END_SECTION:waka-->
 
 ---
