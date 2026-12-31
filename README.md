@@ -143,7 +143,7 @@
 
 **🐱 My GitHub Data** 
 
-> 📦 222.5 kB Used in GitHub's Storage 
+> 📦 223.5 kB Used in GitHub's Storage 
  > 
 > 🏆 603 Contributions in the Year 2026
  > 
@@ -180,42 +180,26 @@ Sunday                   398 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Other                    12 mins             ████████████░░░░░░░░░░░░░   48.31 % 
-Python                   11 mins             ████████████░░░░░░░░░░░░░   46.04 % 
-Markdown                 1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   04.44 % 
-YAML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.22 % 
+Python                   11 mins             ██████████████████████░░░   89.05 % 
+Markdown                 1 min               ██░░░░░░░░░░░░░░░░░░░░░░░   08.59 % 
+YAML                     0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   02.35 % 
 
 🔥 Editors: 
-VS Code                  25 mins             █████████████████████████   100.00 % 
+VS Code                  12 mins             █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-service-ownership-lab    12 mins             ████████████░░░░░░░░░░░░░   48.31 % 
-agent-sprite-forge       12 mins             ████████████░░░░░░░░░░░░░   48.03 % 
-RAG-AI-Pro               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   02.00 % 
-energy_realtime          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.66 % 
+agent-sprite-forge       12 mins             ███████████████████████░░   92.90 % 
+RAG-AI-Pro               0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   03.88 % 
+energy_realtime          0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   03.22 % 
 
 💻 Operating System: 
-Windows                  25 mins             █████████████████████████   100.00 % 
+Windows                  12 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 12 mins (48.31%)
-
-✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
-
-🔤 0 Input Tokens, 0 Output Tokens
-
-💵 $0.00 Estimated AI Cost This Week
-
-🧠 2 AI Sessions, 9 AI Prompts
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 250 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in JavaScript** 
@@ -231,7 +215,7 @@ MDX                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 30/12/2026 05:57:51 UTC
+ Last Updated on 31/12/2026 05:59:17 UTC
 <!--END_SECTION:waka-->
 
 ---
